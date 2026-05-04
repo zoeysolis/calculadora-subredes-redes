@@ -1,2 +1,8 @@
-# calculadora-subredes-redes
-Herramienta desarrollada en Python y wxPython que automatiza el cálculo de direcciones de red, broadcast y máscaras CIDR, validando conceptos de Redes de Datos
+## Características:
+Lógica de Redes: Calcula direcciones de Red, Broadcast, Máscara y cantidad de hosts disponibles.
+
+Validación IP: Implementa lógica para asegurar que la dirección ingresada cumpla con el formato IPv4.
+
+Paradigma POO: Separa el cálculo técnico (modelo) de la visualización (interfaz).
+
+Interfaz wxPython: Presentación clara de los resultados en una tabla o lista.
